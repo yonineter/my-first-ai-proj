@@ -1,0 +1,24 @@
+{
+  "name": "video-editor",
+  "version": "1.0.0",
+  "scripts": {
+    "studio": "npx remotion studio",
+    "render": "npx remotion render MainComposition out/video.mp4",
+    "prepare-video": "node scripts/prepare-video.mjs"
+  },
+  "dependencies": {
+    "@remotion/captions": "^4.0.448",
+    "@remotion/cli": "^4.0.448",
+    "@remotion/install-whisper-cpp": "^4.0.448",
+    "@remotion/media": "^4.0.448",
+    "@remotion/media-utils": "^4.0.448",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "remotion": "^4.0.448",
+    "typescript": "^6.0.2"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3"
+  }
+}
