@@ -1,0 +1,26 @@
+{
+  "name": "hebrew-video-editor",
+  "version": "1.0.0",
+  "description": "Hebrew subtitles video editor with silence detection",
+  "scripts": {
+    "start": "npx remotion studio",
+    "build": "npx remotion render VideoWithSubtitles out/video.mp4",
+    "transcribe": "npx ts-node -e \"import('./scripts/transcribe.mts')\"",
+    "detect-silence": "node --loader ts-node/esm scripts/detect-silence.mts"
+  },
+  "dependencies": {
+    "@remotion/captions": "^4.0.0",
+    "@remotion/cli": "^4.0.448",
+    "@remotion/install-whisper-cpp": "^4.0.0",
+    "@remotion/media": "^4.0.448",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "remotion": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.0.0"
+  }
+}
