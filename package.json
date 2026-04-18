@@ -4,9 +4,11 @@
   "description": "Automated Hebrew-subtitle video editor powered by Remotion + Whisper.cpp",
   "private": true,
   "scripts": {
-    "start": "npx remotion studio",
-    "render": "npx remotion render VideoComposition out/final.mp4",
-    "process-video": "npx tsx scripts/process-video.ts"
+    "start": "remotion studio",
+    "render": "remotion render VideoComposition out/final.mp4",
+    "process-video": "tsx scripts/process-video.ts",
+    "studio": "remotion studio",
+    "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "@remotion/captions": "4.0.290",
