@@ -1,0 +1,8 @@
+node_modules/
+dist/
+out/
+whisper.cpp/
+public/audio.wav
+public/captions.json
+public/silences.json
+.DS_Store
